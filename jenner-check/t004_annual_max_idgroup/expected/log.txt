@@ -1,0 +1,33 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA sample_results
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote sample_results (25 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=sample_results
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 25 rows from sample_results.
+NOTE: Wrote prestandard (25 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA standard
+
+
+NOTE: Read 25 rows from prestandard.
+NOTE: Wrote standard (25 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset byyearmax has 23 observations and 9 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=byyearmax
+
+NOTE: PROC PRINT completed: 23 observations printed, 6 variables

@@ -1,0 +1,12 @@
+                                                   The FREQ Procedure
+
+AnalyteName                       Frequency    Percent
+-------------------------------------------------------
+Arsenic*                                  6     24.00
+Atrazine*                                 2      8.00
+Combined Radium 226 & 228*                2      8.00
+HAA5 (total Haloacetic acids)*            3     12.00
+Nitrate*                                  6     24.00
+PCE(TETRACHLOROETHYLENE)*                 1      4.00
+TCE (TRICHLOROETHYLENE)*                  1      4.00
+TTHM (total trihalomethanes?)*            4     16.00

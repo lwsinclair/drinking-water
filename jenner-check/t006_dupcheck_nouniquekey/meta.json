@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_dupcheck_nouniquekey",
+  "source_file": "create water quality table GH.sas",
+  "source_blob_sha": "6e74d49524b83d1f64bdfbe87995295069e58248",
+  "source_commit": "e90ff0861ad4da8a6d3ec2a97369f9e372b3de2f",
+  "tier": "real_data",
+  "notes": "The program's duplicate-detection QC: PROC SORT NOUNIQUEKEY over the natural sample key. One deliberately repeated key in the sample data lets the check surface a collision. Mock staging data via DATALINES."
+}

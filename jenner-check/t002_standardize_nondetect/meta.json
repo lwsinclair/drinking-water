@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_standardize_nondetect",
+  "source_file": "create water quality table GH.sas",
+  "source_blob_sha": "6e74d49524b83d1f64bdfbe87995295069e58248",
+  "source_commit": "e90ff0861ad4da8a6d3ec2a97369f9e372b3de2f",
+  "tier": "real_data",
+  "notes": "Runs the program's non-detect standardization DATA step verbatim (half-detection-limit substitution, wholesaler-aware SamplePointID via CATX, analyte floors for Radium 4010 and Atrazine 2050) over the sample data."
+}

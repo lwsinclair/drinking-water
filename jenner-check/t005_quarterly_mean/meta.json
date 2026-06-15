@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_quarterly_mean",
+  "source_file": "create water quality table GH.sas",
+  "source_blob_sha": "6e74d49524b83d1f64bdfbe87995295069e58248",
+  "source_commit": "e90ff0861ad4da8a6d3ec2a97369f9e372b3de2f",
+  "tier": "real_data",
+  "notes": "Quarterly mean for Nitrate and Atrazine with the quarter label built from the yyqd6. format and PUT(), as in the program's by-quarter section. Mock staging data via DATALINES."
+}

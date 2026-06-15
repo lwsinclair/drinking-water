@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_format_analyte_labels",
+  "source_file": "create water quality table GH.sas",
+  "source_blob_sha": "6e74d49524b83d1f64bdfbe87995295069e58248",
+  "source_commit": "e90ff0861ad4da8a6d3ec2a97369f9e372b3de2f",
+  "tier": "real_data",
+  "notes": "Applies the program's USEPA analyte-code PROC FORMAT value map to a schema-faithful sample of the staging.sample_results table and tabulates analyte names with PROC FREQ. staging libname satisfied with inline DATALINES."
+}

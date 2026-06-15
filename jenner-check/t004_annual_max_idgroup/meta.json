@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_annual_max_idgroup",
+  "source_file": "create water quality table GH.sas",
+  "source_blob_sha": "6e74d49524b83d1f64bdfbe87995295069e58248",
+  "source_commit": "e90ff0861ad4da8a6d3ec2a97369f9e372b3de2f",
+  "tier": "real_data",
+  "notes": "Annual maximum concentration per water system and analyte using PROC MEANS MAX/N/SUM with IDGROUP(MAX out=), as in the program's maximum-aggregation step. Mock staging data via DATALINES."
+}

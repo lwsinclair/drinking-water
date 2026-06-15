@@ -1,0 +1,6 @@
+
+  Obs  PWSIDNUMBER  ANALYTECODE  SAMPLEPOINTID  DATESAMPLED  CONCENTRATION
+-----  -----------  -----------  -------------  -----------  -------------
+    1  NY0100001           1005  SP01             02JAN2022          1.800
+    2  NY0100001           1005  SP01             02JAN2022          1.850
+

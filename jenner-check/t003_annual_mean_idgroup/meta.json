@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_annual_mean_idgroup",
+  "source_file": "create water quality table GH.sas",
+  "source_blob_sha": "6e74d49524b83d1f64bdfbe87995295069e58248",
+  "source_commit": "e90ff0861ad4da8a6d3ec2a97369f9e372b3de2f",
+  "tier": "real_data",
+  "notes": "Annual mean concentration by sampling station then year using PROC MEANS with CLASS, NWAY and IDGROUP(MAX out=), excluding TTHM/HAA5 as in the program. Mock staging data via DATALINES."
+}
